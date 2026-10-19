@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
@@ -28,3 +29,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+=======
+*.class
+*.exe
+>>>>>>> 4fd0c6ebfcf1be9021502f577a95b497cf4eb59f
