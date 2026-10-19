@@ -1,2 +1,0 @@
-# Java
-Java self studying
